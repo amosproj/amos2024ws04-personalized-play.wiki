@@ -1,2 +1,0 @@
-> [!TIP]
-> Getting Started
