@@ -1,1 +1,2 @@
+> [!TIP]
 > Getting Started
