@@ -1,4 +1,6 @@
- # 🧩 Welcome to the home of MUMBI: the AI-powered family play companion. 
+ # 🧩 Welcome to MUMBI
+
+<p align="center">The AI-powered family play companion. </p>
 
 This Wiki is your go-to guide for everything about our project, from our mission and vision to development updates. Let's create a meaningful play together! 🎉
 
