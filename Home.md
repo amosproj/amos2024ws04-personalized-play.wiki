@@ -18,7 +18,3 @@ Our mission is to build a smart, intuitive AI agent that makes high-quality, res
 By leveraging everyday household items and existing toys, MUMBI delivers personalized, adaptive play experiences that foster cognitive, physical, social, and emotional development in young children while supporting parents in creating meaningful connections.
 
 We aim to integrate seamlessly into daily life, ensuring accessibility, scientific integrity, and real-world impact.
-
-<p align="center">
-  Created with ❤️ by <b>CogniKids</b> team
-</p>
