@@ -28,13 +28,13 @@ Copy example environment files to configure your environment.
   
   ```
 
-  - Repeat this command in directories like `flows`, `functions`, and `app` if they have their own `.env.example` files.
+  - Repeat this command in directories like `backend` and `app` if they have their own `.env.example` files.
   - Customize each `.env` file as necessary for your local setup.
 
 
 ### Install Dependencies
 
-Navigate to each directory (`flows`, `functions`, and `app`) and install dependencies.
+Navigate to each directory (`backend` and `app`) and install dependencies.
 
 - **Command**:
   
@@ -54,9 +54,9 @@ To test the mobile interface, download the Expo Developer build from [Expo.dev](
 
 Each component has specific commands to start in development mode. Follow these steps:
 
-#### Start the Flows
+#### Start the backend
 
-- **Command** (from the `flows` directory):
+- **Command** (from the `backend` directory):
   
   ```bash
   
@@ -64,7 +64,12 @@ Each component has specific commands to start in development mode. Follow these 
   
   ```
 
-  This initiates real-time compilation for Firebase Genkit flows, ideal during active development.
+ This command starts all required processes, including:
+
+  - Real-time compilation for Firebase Genkit flows.
+  - Firebase functions in development mode with immediate application of code changes.
+  - Firebase emulators to test backend services locally.
+  - The Genkit Developer UI for managing and testing flows.
 
 - **Production Option**:
   
@@ -74,60 +79,7 @@ Each component has specific commands to start in development mode. Follow these 
   
   ```
 
-  Use this command to build flows without real-time updates if you’re not actively developing.
-
-
-#### Start the Functions
-
-- **Command** (from the `functions` directory):
-  
-  ```bash
-  
-  npm run dev
-  
-  ```
-
-  Runs Firebase functions in development mode, applying code changes immediately.
-
-- **Production Option**:
-  
-  ```bash
-  
-  npm run build
-  
-  ```
-
-  Use this command to build functions for a stable production environment.
-
-
-#### Start Firebase Emulators
-
-To emulate Firebase services locally, initiate the emulators.
-
-- **Command** (from the root directory):
-  
-  ```bash
-  
-  GENKIT_ENV=dev firebase emulators:start --inspect-functions
-  
-  ```
-
-  This command launches Firebase emulators, allowing you to test backend services locally without cloud deployment.
-
-
-#### Start the Genkit Developer UI
-
-From the `flows` directory, launch the Genkit Developer UI.
-
-- **Command**:
-  
-  ```bash
-  
-  npm run genkit:start
-  
-  ```
-
-  This provides a visual interface for managing and testing flows, ideal for quickly validating your configurations.
+  Use this command to build the backend without real-time updates if you’re not actively developing.
 
 
 #### Start the Expo Dev Server
@@ -143,3 +95,4 @@ To view the project on a mobile device, start the Expo server from the `app` dir
   ```
 
   This will start the Expo development server, enabling real-time updates on a connected device (e.g., Android emulator or physical device).
+
