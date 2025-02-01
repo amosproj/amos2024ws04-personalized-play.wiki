@@ -28,7 +28,7 @@ Our system architecture consists of multiple interconnected projects , with the 
 
 ## System Overview
 
-The system integrates React Native, Firebase, and OpenAI APIs to deliver personalized, interactive play experiences.
+The system integrates React Native and Firebase to deliver personalized, interactive play experiences.
 
 1. **React Native**: Allows users to interact with an AI that generates personalized play suggestions for parents of children under 5. 
 
@@ -61,7 +61,6 @@ For our project, we are going to use the following tech stack:
 2. [Firebase](https://firebase.google.com/)
 3. [Google Cloud](https://cloud.google.com/)
 4. [Firebase GenKit](https://firebase.google.com/docs/genkit)
-5. [OpenAI API](https://platform.openai.com/docs/overview)
 
 ## DevOps
 
