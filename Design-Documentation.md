@@ -44,7 +44,7 @@ The system integrates React Native and Firebase to deliver personalized, interac
 
 # Tech Stack Used
 
-For our project, we are going to use the following tech stack: 
+For our project, we are using the following tech stack: 
 
 ## Frontend
 
