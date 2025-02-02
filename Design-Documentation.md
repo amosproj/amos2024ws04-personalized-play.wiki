@@ -83,39 +83,14 @@ For our project, we are going to use the following tech stack:
 
 # Repository Structure
 
-```bash
-├── .firebaserc  
-├── .gitignore  
-├── .turbo  
-│   └── daemon  
-├── Documentation  
-│   └── README.md  
-├── README.md  
-├── biome.json  
-├── firebase.json  
-├── firestore.indexes.json  
-├── package.json  
-├── turbo.json  
-├── apps  
-│   ├── flows  
-│   │   ├── package.json  
-│   │   └── vite.config.ts  
-│   ├── functions  
-│   │   ├── package.json  
-│   │   └── vite.config.ts  
-│   └── mobile  
-│       ├── App.tsx  
-│       ├── app.json  
-│       ├── global.css  
-│       ├── metro.config.js  
-│       └── tailwind.config.js  
-├── Deliverables  
-│   ├── README.md  
-│   └── sprint-01  
-│       ├── feature-board.tsv  
-│       └── readme.md  
-└── .github  
-    └── ISSUE_TEMPLATE  
-        ├── bug_report.md  
-        └── feature_request.md  
-```
+|
+├── 📁 .github                    # GitHub workflows, issue, and PR templates
+├── 📁 app                        # React Native mobile app code
+├── 📁 backend                    # Firebase functions and genkit flows
+├── 📁 media                      # README media
+├── 📄 .gitignore                 
+├── 📄 biome.json                 # Code lint and format config
+├── 📄 LICENSE                    
+├── 📄 README.md                  # Project overview and setup
+|
+
