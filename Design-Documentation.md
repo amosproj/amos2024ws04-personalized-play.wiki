@@ -35,7 +35,6 @@ The system integrates React Native and Firebase to deliver personalized, interac
 2. **Firestore**: Stores user data such as parent profiles, child information (e.g., name, age), and play preferences, enriching AI-driven suggestions.
 
 3. **Input Processing**:
-  - **Speech-to-Text**: Voice inputs are converted to text via Google Cloud Speech-to-Text API.
   - **Multimodal Embeddings**: Text and image inputs are processed using a multimodal embeddings model to generate vector representations.
   - **Document Retrieval**: Embeddings are used to search a vector database for relevant documents.
   - **Chat Generation**: Relevant documents and user queries are passed to the Chat Generation Model, with responses delivered back to the app.
@@ -76,14 +75,12 @@ For our project, we are going to use the following tech stack:
  - Firebase CLI
  - Emulators
 2. **Project Setup**
-  - **Turborepo**: `monorepo` tool for managing multiple `js/ts` projects.
   - **Firebase services**:
     - **Auth**: For user authentication.
     - **Firestore**: For data storage.
     - **Functions**: For server-side logic.
     - **GenKit**: For AI-driven logic.
   - **Biome.js**: For linting and code formatting.
-  - **Google Cloud Platform**: APIs for speech-to-text and other services.
 
 # Repository Structure
 
