@@ -81,7 +81,11 @@ For our project, we are going to use the following tech stack:
     - **GenKit**: For AI-driven logic.
   - **Biome.js**: For linting and code formatting.
 
-# Repository Structure
+## Repository Structure
+
+Below is the organized structure of the project files and directories with sorted descriptions for each:
+
+```plaintext
 
 |
 ├── 📁 .github                    # GitHub workflows, issue, and PR templates
@@ -94,3 +98,4 @@ For our project, we are going to use the following tech stack:
 ├── 📄 README.md                  # Project overview and setup
 |
 
+```
