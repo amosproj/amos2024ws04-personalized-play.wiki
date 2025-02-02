@@ -58,7 +58,6 @@ For our project, we are going to use the following tech stack:
 
 1. [Node.js](https://nodejs.org/en)
 2. [Firebase](https://firebase.google.com/)
-3. [Google Cloud](https://cloud.google.com/)
 4. [Firebase GenKit](https://firebase.google.com/docs/genkit)
 
 ## DevOps
