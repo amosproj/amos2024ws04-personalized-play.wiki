@@ -40,7 +40,8 @@ The system integrates React Native and Firebase to deliver personalized, interac
   - **Chat Generation**: Relevant documents and user queries are passed to the Chat Generation Model, with responses delivered back to the app.
 
 ## Diagram of runtime components
-![Runtime Components Diagram](https://github.com/amosproj/amos2024ws04-personalized-play/blob/main/Deliverables/sprint-02/runtime-components.png?raw=true)
+![Runtime Components Diagram](https://github.com/user-attachments/assets/abbcfe56-35b1-4194-b77e-132dd15f73d8)
+
 
 # Tech Stack Used
 
